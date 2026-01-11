@@ -1,0 +1,42 @@
+
+<div class="admin-container">
+    <h1 class="header">MASTER ADMIN PANEL - BISWAJIT</h1>
+    <div class="grid">
+        <div class="card">
+            <h3>WEBSITE CONTROL</h3>
+            <p>Status: <span id="statusLabel" style="color:lime">Online</span></p>
+            <button class="btn blue" onclick="setStatus('main', 'on')">MAIN / ON</button>
+            <button class="btn red" onclick="setStatus('main', 'off')">MAIN / OF</button>
+            <div style="margin-top:10px;">
+                <button class="btn red" onclick="setStatus('404', 'on')">404 / ON</button>
+                <button class="btn green" onclick="setStatus('404', 'off')">404 / OF</button>
+            </div>
+        </div>
+        <div class="card">
+            <h3>THEMES & BROADCAST</h3>
+            <select id="themePicker" onchange="updateTheme(this.value)">
+                <option value="default">DEFAULT GREEN</option>
+                <option value="dragon">DRAGON (Red Fire)</option>
+                <option value="anakonda">ANAKONDA (Green Snake)</option>
+                <option value="matrix">MATRIX (Code Rain)</option>
+                <option value="neon">NEON PURPLE</option>
+                <option value="blood">BLOOD MOON</option>
+                <option value="gold">ROYAL GOLD</option>
+                <option value="cyber">CYBERPUNK</option>
+                <option value="ocean">OCEAN BLUE</option>
+                <option value="ghost">GHOST WHITE</option>
+            </select>
+            <input type="text" id="adminNotice" placeholder="Public site par message bhejo">
+            <button class="btn yellow" onclick="sendNotice()">SEND MESSAGE</button>
+        </div>
+        <div class="card full-width">
+            <h3>ADD / UPDATE PANEL BUTTONS</h3>
+            <input type="text" id="panelName" placeholder="Button Name (e.g., AXIZ-R)">
+            <input type="text" id="panelLink" placeholder="Download Link">
+            <button class="btn green" onclick="addOrUpdate()">ADD / UPDATE LINK</button>
+            
+            <div id="panelList" class="panel-list">
+                </div>
+        </div>
+    </div>
+</div>
